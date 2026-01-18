@@ -9,7 +9,7 @@ from telethon import TelegramClient, events, errors, functions, types
 from telethon.sessions import StringSession
 
 # ================= CONFIG =================
-API_ID = int(os.getenv("API_ID", 36637587)
+API_ID = int(os.getenv("API_ID", 36637587))
 API_HASH = os.getenv("API_HASH", "82265892d0fe2ef4bbe6408497b2dd3f")
 SESSION_STRING = os.getenv("SESSION_STRING")
 
